@@ -64,7 +64,7 @@ jobs:
       - name: Cache cargo registry and build
         uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2
       - name: Install nextest
-        uses: taiki-e/install-action@edd1279e3248d9222de8fec207326dd445618e0b # nextest
+        uses: taiki-e/install-action@b3d649289db282fb5cba0b1d9b6407de2aa43a04 # nextest
       - name: Build
         run: cargo build --verbose
       - name: Run tests
@@ -99,7 +99,7 @@ jobs:
         with:
           toolchain: stable
       - name: Install cargo-machete
-        uses: taiki-e/install-action@b4273df60e2931e193a224d91c1ba2ca33404355 # cargo-machete
+        uses: taiki-e/install-action@142ce5cdff08c53b104e372877d8d903fcf993f4 # cargo-machete
       - name: Check unused dependencies
         run: cargo machete
 
